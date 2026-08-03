@@ -1,0 +1,19 @@
+Senior Full Stack Engineer (Python / React / AWS / Docker)
+
+Job Description:
+We are seeking an experienced Senior Full Stack Engineer to lead the development of our cloud-native SaaS platform.
+
+Key Responsibilities:
+- Design, build, and deploy robust microservices using Python, Django, FastAPI, and PostgreSQL.
+- Construct intuitive, responsive frontend interfaces with React, TypeScript, and Tailwind CSS.
+- Manage cloud infrastructure on AWS (EC2, S3, ECS, Lambda) and containerize services using Docker and Kubernetes.
+- Implement automated CI/CD deployment pipelines using GitHub Actions and Terraform.
+- Conduct code reviews, unit testing, and enforce software architecture best practices.
+
+Requirements:
+- 4+ years of full-stack web development experience.
+- Strong proficiency in Python, Django REST Framework, JavaScript, TypeScript, and SQL.
+- Extensive experience with React.js, Redux, and modern CSS frameworks.
+- Hands-on experience with Docker, Kubernetes, AWS, and CI/CD pipelines.
+- Deep knowledge of PostgreSQL database optimization, Redis caching, and REST APIs.
+- Excellent communication and Agile team leadership skills.

@@ -1,0 +1,469 @@
+/* Binance Design Analysis System for Resume ATS Scoring System */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Binance Colors */
+  --primary: #FCD535;              /* Binance Yellow */
+  --primary-active: #F0B90B;       /* Press/Hover Darker Yellow */
+  --primary-disabled: #3A3A1F;     /* Disabled CTA Yellow on Dark */
+  --ink: #181A20;                  /* Light Surface Primary Text */
+  --body: #EAECEF;                 /* Dark Surface Running Body Text */
+  --body-on-light: #181A20;        /* Light Surface Body Text */
+  --muted: #707A8A;                /* Secondary Text / Captions / Headers */
+  --muted-strong: #929AA5;         /* Emphasized Label Muted */
+  --hairline-on-light: #EAECEF;    /* 1px Hairline Border on Light */
+  --hairline-on-dark: #2B3139;     /* 1px Hairline Border on Dark */
+  --border-strong: #CDD1D6;
+  
+  /* Surfaces & Canvas */
+  --canvas-light: #FFFFFF;         /* Transactional Light Canvas */
+  --canvas-dark: #0B0E11;          /* Deep Near-Black Dark Floor */
+  --surface-card-dark: #1E2329;    /* Elevated Cards / Tables on Dark */
+  --surface-elevated-dark: #2B3139;/* Step Lighter Cards / Panels */
+  --surface-soft-light: #FAFAFA;   /* Light Footer Floor */
+  --surface-strong-light: #F5F5F5; /* Muted Input Background */
+  
+  --on-primary: #181A20;           /* Black Text on Yellow Primary */
+  --on-dark: #FFFFFF;              /* Pure White Text on Dark */
+  
+  /* Trading Directional Semantics */
+  --trading-up: #0ECB81;           /* Price Up / Success Green */
+  --trading-down: #F6465D;         /* Price Down / Danger Red */
+  --accent-turquoise: #2DBDB6;     /* Secondary Feature Accent */
+  --info: #3B82F6;                 /* Info Blue / Focus Ring */
+  --info-ring: rgba(59, 130, 246, 0.5);
+
+  /* Typography Stack */
+  --font-editorial: 'Inter', 'BinanceNova', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-number: 'IBM Plex Sans', 'BinancePlex', 'Inter', monospace, sans-serif;
+
+  /* Border Radius Scale */
+  --rounded-xs: 2px;
+  --rounded-sm: 4px;
+  --rounded-md: 6px;
+  --rounded-lg: 8px;
+  --rounded-xl: 12px;
+  --rounded-pill: 9999px;
+  --rounded-full: 9999px;
+
+  /* Spacing Scale */
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+  --spacing-section: 80px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  background-color: var(--canvas-dark);
+  color: var(--body);
+  font-family: var(--font-editorial);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  overflow-x: hidden;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Binance Display Headlines (Weight 600-700, BinanceNova style) */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-editorial);
+  font-weight: 700;
+  color: var(--on-dark);
+  letter-spacing: -0.5px;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem); /* 64px hero display */
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+h2 {
+  font-size: clamp(2rem, 3.5vw, 3rem); /* 48px display-lg */
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+h3 {
+  font-size: clamp(1.5rem, 2.5vw, 2.5rem); /* 40px display-md */
+  line-height: 1.15;
+  letter-spacing: -0.3px;
+  font-weight: 600;
+}
+
+h4 {
+  font-size: 1.5rem; /* 24px title-lg */
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+p {
+  font-size: 14px; /* body-md */
+  font-weight: 400;
+  color: var(--body);
+  line-height: 1.5;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--primary-active);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: var(--font-editorial);
+}
+
+/* Tabular Financial Numbers (BinancePlex) */
+.number-tabular {
+  font-family: var(--font-number);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.number-display-xl {
+  font-family: var(--font-number);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.3px;
+  color: var(--primary);
+}
+
+.number-md {
+  font-family: var(--font-number);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.number-sm {
+  font-family: var(--font-number);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+/* Primary Button: Binance Yellow (#FCD535) */
+.button-primary, .btn-accent, .btn-primary {
+  background-color: var(--primary);
+  color: var(--on-primary);
+  font-family: var(--font-editorial);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 12px 24px;
+  height: 40px;
+  border-radius: var(--rounded-md); /* 6px */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.button-primary:hover, .btn-accent:hover, .btn-primary:hover {
+  background-color: var(--primary-active);
+  color: var(--on-primary);
+}
+
+.button-primary:disabled, .btn-primary:disabled {
+  background-color: var(--primary-disabled);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+/* Primary Pill Button ("Sign Up" / Prominent Feature CTA) */
+.button-primary-pill {
+  background-color: var(--primary);
+  color: var(--on-primary);
+  font-family: var(--font-editorial);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 14px 32px;
+  height: 44px;
+  border-radius: var(--rounded-pill); /* 9999px */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.button-primary-pill:hover {
+  background-color: var(--primary-active);
+}
+
+/* Secondary Button on Dark Canvas */
+.button-secondary-on-dark, .btn-secondary, .btn-ghost {
+  background-color: var(--surface-card-dark);
+  color: var(--on-dark);
+  font-family: var(--font-editorial);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 12px 24px;
+  height: 40px;
+  border: 1px solid var(--hairline-on-dark);
+  border-radius: var(--rounded-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.button-secondary-on-dark:hover, .btn-secondary:hover, .btn-ghost:hover {
+  background-color: var(--surface-elevated-dark);
+  border-color: var(--border-strong);
+  color: var(--on-dark);
+}
+
+/* Trading Direction Buttons */
+.button-trading-up {
+  background-color: var(--trading-up);
+  color: var(--on-dark);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: var(--rounded-sm); /* 4px */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.button-trading-down {
+  background-color: var(--trading-down);
+  color: var(--on-dark);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: var(--rounded-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+/* Card & Surface Containers */
+.markets-table-card, .stadium-card, .feature-photo-card {
+  background-color: var(--surface-card-dark);
+  border: 1px solid var(--hairline-on-dark);
+  border-radius: var(--rounded-xl); /* 12px */
+  padding: var(--spacing-lg); /* 24px */
+  transition: border-color 0.2s ease;
+}
+
+.markets-table-card:hover, .stadium-card:hover {
+  border-color: var(--surface-elevated-dark);
+}
+
+.trust-badge {
+  background-color: var(--surface-card-dark);
+  color: var(--on-dark);
+  border: 1px solid var(--hairline-on-dark);
+  border-radius: var(--rounded-lg); /* 8px */
+  padding: 16px 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.spec-cell {
+  background-color: var(--surface-elevated-dark);
+  border: 1px solid var(--hairline-on-dark);
+  border-radius: var(--rounded-lg);
+  padding: 24px;
+}
+
+/* Price Cell Semantics */
+.price-up-cell {
+  color: var(--trading-up) !important;
+  font-family: var(--font-number);
+  font-weight: 600;
+}
+
+.price-down-cell {
+  color: var(--trading-down) !important;
+  font-family: var(--font-number);
+  font-weight: 600;
+}
+
+/* Badges & Tags */
+.badge-no-ai {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--surface-card-dark);
+  border: 1px solid var(--hairline-on-dark);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: var(--rounded-md);
+}
+
+.skill-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--rounded-sm);
+  font-family: var(--font-editorial);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.skill-pill.matched {
+  background-color: rgba(14, 203, 129, 0.12);
+  border: 1px solid var(--trading-up);
+  color: var(--trading-up);
+}
+
+.skill-pill.missing {
+  background-color: rgba(246, 70, 93, 0.12);
+  border: 1px solid var(--trading-down);
+  color: var(--trading-down);
+}
+
+/* Priority Callouts */
+.priority-high {
+  background-color: rgba(246, 70, 93, 0.15);
+  color: var(--trading-down);
+  border: 1px solid var(--trading-down);
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: var(--rounded-xs);
+}
+
+.priority-medium {
+  background-color: rgba(252, 213, 53, 0.15);
+  color: var(--primary);
+  border: 1px solid var(--primary);
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: var(--rounded-xs);
+}
+
+.priority-low {
+  background-color: rgba(59, 130, 246, 0.15);
+  color: var(--info);
+  border: 1px solid var(--info);
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: var(--rounded-xs);
+}
+
+/* Form Inputs */
+input[type="text"], textarea {
+  background-color: var(--surface-card-dark);
+  border: 1px solid var(--hairline-on-dark);
+  border-radius: var(--rounded-lg);
+  color: var(--on-dark);
+  font-family: var(--font-editorial);
+  font-size: 14px;
+  padding: 10px 16px;
+  height: 40px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+textarea {
+  height: auto;
+}
+
+input[type="text"]:focus, textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px var(--info-ring);
+}
+
+/* Layout Containers */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--canvas-dark);
+}
+
+.main-content {
+  flex: 1;
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 40px 24px 80px 24px;
+}
+
+/* Light Footer Signature Inversion */
+.footer-light {
+  background-color: var(--surface-soft-light);
+  color: var(--body-on-light);
+  border-top: 1px solid var(--hairline-on-light);
+  padding: 64px 24px;
+  margin-top: auto;
+}
+
+/* Responsive Utilities */
+.mobile-menu-btn {
+  display: none !important;
+}
+
+@media (max-width: 992px) {
+  .desktop-nav {
+    display: none !important;
+  }
+  .mobile-menu-btn {
+    display: flex !important;
+  }
+  .desktop-badge {
+    display: none !important;
+  }
+}
+
+/* Animations */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--canvas-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--surface-card-dark);
+  border: 1px solid var(--hairline-on-dark);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}

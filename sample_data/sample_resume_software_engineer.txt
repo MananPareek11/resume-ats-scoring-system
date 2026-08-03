@@ -1,0 +1,33 @@
+Alex Morgan
+Software Engineer
+Email: alex.morgan@email.com | Phone: (555) 234-5678 | Location: San Francisco, CA
+LinkedIn: linkedin.com/in/alexmorgan-dev | GitHub: github.com/alexmorgan-dev
+
+PROFESSIONAL SUMMARY
+Results-driven Full Stack Software Engineer with 4 years of hands-on experience designing, developing, and deploying scalable web applications. Proficient in Python, Django, React, SQL, and RESTful API architecture. Proven track record of optimizing database performance and building responsive frontend interfaces.
+
+TECHNICAL SKILLS
+- Programming Languages: Python, JavaScript, SQL, HTML5, CSS3
+- Frontend Development: React.js, Redux, HTML, CSS, Bootstrap, JavaScript
+- Backend Development: Django, Django REST Framework, Flask, REST API
+- Databases & Caching: PostgreSQL, SQLite, MySQL
+- DevOps & Developer Tools: Git, GitHub, Docker, Postman, Linux, VS Code
+
+WORK EXPERIENCE
+Full Stack Developer | NexaTech Solutions | June 2022 – Present
+- Designed and built scalable RESTful microservices using Django REST Framework and Python for e-commerce platforms.
+- Developed dynamic, component-based user interfaces in React.js, improving page load performance by 30%.
+- Optimized complex PostgreSQL database queries and indexes, reducing response latency by 45%.
+- Participated in daily Agile Scrum ceremonies, sprint planning, and peer code reviews.
+
+Junior Python Developer | CloudByte Software | August 2020 – May 2022
+- Developed internal reporting dashboards using Python, Flask, and SQLite.
+- Created automated unit tests achieving 85% code coverage using pytest.
+- Collaborated with product designers to implement responsive UI components.
+
+EDUCATION
+Bachelor of Science in Computer Science | University of California, Berkeley | 2016 – 2020
+
+CERTIFICATIONS
+- Certified Python Developer
+- AWS Certified Cloud Practitioner

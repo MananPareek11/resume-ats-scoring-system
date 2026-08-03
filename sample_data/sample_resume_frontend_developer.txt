@@ -1,0 +1,28 @@
+Sarah Jenkins
+Senior Frontend Developer
+Email: sarah.j@email.com | Phone: (555) 987-6543 | Portfolio: sarahjenkins.dev
+GitHub: github.com/sarahjenkins-ui | LinkedIn: linkedin.com/in/sarahjenkins-ui
+
+PROFESSIONAL SUMMARY
+Creative and detail-oriented Senior Frontend Developer with 5+ years of experience building accessible, responsive, and high-performance user interfaces using React, TypeScript, Tailwind CSS, and HTML5. Passionate about web accessibility, design systems, and state management.
+
+TECHNICAL SKILLS
+- Languages: JavaScript (ES6+), TypeScript, HTML5, CSS3, SCSS
+- Frameworks & Libraries: React.js, Next.js, Vue.js, Redux Toolkit, Tailwind CSS, Material-UI, Vite
+- Developer Tools: Git, GitHub Actions, Webpack, Babel, Figma, Jest, Cypress
+- Concepts: Responsive Web Design, Web Accessibility (WCAG), REST APIs, GraphQL, Micro-frontends
+
+WORK EXPERIENCE
+Lead Frontend Engineer | PixelCraft Interactive | 2021 – Present
+- Architected enterprise React and TypeScript web applications serving over 500,000 active monthly users.
+- Built a modular UI design system with Tailwind CSS and Storybook, cutting UI development time by 40%.
+- Integrated complex GraphQL endpoints and RESTful APIs using React Query and Axios.
+- Conducted frontend performance optimizations, increasing Google Lighthouse score from 62 to 98.
+
+Frontend Web Developer | WebFront Innovations | 2018 – 2021
+- Developed interactive web features using JavaScript, React, and Redux.
+- Worked closely with UX/UI designers to convert Figma mockups into accessible HTML/CSS components.
+- Implemented automated end-to-end testing suites with Cypress and Jest.
+
+EDUCATION
+Bachelor of Science in Information Technology | University of Washington | 2014 – 2018
